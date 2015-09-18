@@ -1,7 +1,7 @@
 A translation of http://www.reinventingorganizationswiki.com/ to Japanese
 
 # 構造
-- [組織構造](a)
+- [組織構造](Organizational-Structure)
 - スタッフの機能
 - コーディネーション
 

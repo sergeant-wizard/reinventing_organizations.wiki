@@ -15,3 +15,6 @@ A translation of http://www.reinventingorganizationswiki.com/ to Japanese
 
 - 赤色パラダイム
 - [青色パラダイム](Teal-organizations)
+
+# その他
+- [対訳](glossary)

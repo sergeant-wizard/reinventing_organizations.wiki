@@ -1,0 +1,14 @@
+A translation of http://www.reinventingorganizationswiki.com/ to Japanese
+
+# 構造
+- [組織構造](a)
+- スタッフの機能
+- コーディネーション
+
+# 人事
+
+# 日々の業務
+
+# 主要な組織のプロセス
+
+# 背景の説明

@@ -6,4 +6,4 @@
 | Green | 緑色 |
 | Teal | 青色 |
 | Self-Organize | 自己組織化 |
-| Self-Management | 自己マネジメント |
+| Self-Management | セルフ・マネジメント |

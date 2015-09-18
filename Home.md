@@ -12,3 +12,6 @@ A translation of http://www.reinventingorganizationswiki.com/ to Japanese
 # 主要な組織のプロセス
 
 # 背景の説明
+
+- 赤色パラダイム
+- [青色パラダイム](Teal-organizations)

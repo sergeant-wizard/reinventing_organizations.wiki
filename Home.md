@@ -8,6 +8,7 @@ A translation of http://www.reinventingorganizationswiki.com/ to Japanese
 # 人事
 
 # 日々の業務
+- [価値観](Culture)
 
 # 主要な組織のプロセス
 
